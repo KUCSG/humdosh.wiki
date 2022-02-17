@@ -1,3 +1,3 @@
-Character - Provides character education that helps other MEs to succeed
-Stitch - Provides stitching training 
+1. Character - Provides character education that helps other MEs to succeed
+2. Stitch - Provides stitching training 
 
