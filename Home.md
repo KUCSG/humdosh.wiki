@@ -1,4 +1,4 @@
-# Legacy International 
+# Baahum
 Leaving a legacy
 A brainstorming session
 ## Characteristics
