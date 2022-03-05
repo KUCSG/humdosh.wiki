@@ -1,4 +1,4 @@
-# Baahum
+# Humdosh
 Leaving a legacy
 A brainstorming session
 ## Characteristics
